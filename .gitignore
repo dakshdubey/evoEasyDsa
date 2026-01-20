@@ -1,0 +1,11 @@
+target/
+*.class
+*.log
+.DS_Store
+.idea/
+.vsc/
+*.vsproj
+.gemini/
+build.sh
+setup_env.sh
+install_env.sh
